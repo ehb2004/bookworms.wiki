@@ -1,1 +1,0 @@
-Meeting 1 Notes (10/16): 
