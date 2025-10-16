@@ -1,4 +1,4 @@
-Welcome to the group-musical-spoon wiki!
+Welcome to the Bookworms!
 | Member | Bio (2 lines) | Personality Type | Major/Career Path |
 | :-------: | :------: | :-------: | :------:  |
 | Name   | Short bio here | Enneagram / MBTI    | Example: Coding, Infrastructure, Data Science
