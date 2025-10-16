@@ -14,7 +14,7 @@ At least seven related screenshots to guide product development.
 ### App Name: Whispering Pages
 ### Overview
 Whispering Pages is an app designed for all readers! This platform comes with several features that are helpful to those who read every day or can when they have the time. This is designed to help tracking those reads become simple. No more having to mental note what has been read, not read, and whether you have the book or not. Additionally, those fellow bookworm friends can get involved! Invite your friends to Whispering Pages to see what they are reading and see reviews on their reads to inspire your next read!
----
+___
 ### Key Features of Whispering Pages
 **🐛 Virtual Bookshelf:** Log all of the books that you have read, are currently reading, and want to or plan to read. \
 **🐛 Current Read Tracker:** Have a way to track the book or books that you are in the middle of reading. \
@@ -22,6 +22,6 @@ Whispering Pages is an app designed for all readers! This platform comes with se
 **🐛 Friend Feed:** See what your friends on Whispering Pages are reading. See if you are reading the same thing or are into the same genres. They may inspire your next read! \
 **🐛 Book Reviews:** See what your fellow readers are thinking on their reads. This could totally make or break your next read, if you were on the line about a book. \
 **🐛 Reading Insights:** This could help you realize how many books you have read in the last thirty days, or however long! 
----
+___
 ### Target Audience
 The target audience of Whispering Pages is anyone who loves books and reading - no matter age, level, or reading frequency! This is for readers to enjoy their reads, track them easily, and connect with fellow readers. 
