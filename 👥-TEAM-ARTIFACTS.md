@@ -1,5 +1,5 @@
 Welcome to the Bookworms!
-| Member | Bio (2 lines) | Personality Type | Major/Career Path |
+| Member | Bio (2 lines) | Enneagram Personality Type | Major/Career Path |
 | :-------: | :------: | :-------: | :------:  |
 | Erika Beasley   | I am from Huntsville, Alabama. Graduating from UNA in May 26'!  | Type 7 | Information Technology (Cybersecurity)
 | Olivia Sharpston | I am from Florence, Alabama. I am graduating from UNA in May of 2026 | Type 2 | Information Technology (HCI/UX)
