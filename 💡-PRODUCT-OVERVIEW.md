@@ -25,3 +25,12 @@ ___
 ___
 ### Target Audience
 The target audience of Whispering Pages is anyone who loves books and reading - no matter age, level, or reading frequency! This is for readers to enjoy their reads, track them easily, and connect with fellow readers. 
+
+___
+### Screenshots
+#### Goodreads Bookshelf Tracker
+<img width="320" height="662" alt="image" src="https://github.com/user-attachments/assets/432f0f6b-7269-448e-a7fd-75dde05be021" />
+Goodreads has a very simple but effective system for tracking your current read, TBR list, and your want-to-read selections. 
+
+##### Goodreads Recommend to Friends
+<img width="891" height="211" alt="image" src="https://github.com/user-attachments/assets/d74202e8-53f4-4ca2-8f0b-b9cb5a6f72fb" /> 
