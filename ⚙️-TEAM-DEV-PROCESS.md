@@ -2,7 +2,7 @@
 * Protect main branch
 * Require code review before merge
 
-### Meetings
+### 🧾 Meeting Notes & Logs
 [Team Meeetings](https://github.com/ehb2004/bookworms/issues?q=is%3Aissue%20state%3Aopen%20label%3Ameetings) \
 [Stand-Up Meetings](https://github.com/ehb2004/bookworms/issues?q=label%3A%22standups%22)
 
