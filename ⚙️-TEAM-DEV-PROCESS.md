@@ -2,6 +2,8 @@
 * Protect main branch
 * Require code review before merge
 
+Team Meeetings ...
+Standups ...
 
 ### Start of Team Proposal (Due: October 21, 2025)
 ---
