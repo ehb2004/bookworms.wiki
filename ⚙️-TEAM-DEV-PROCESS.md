@@ -2,7 +2,8 @@
 * Protect main branch
 * Require code review before merge
 
-Team Meeetings ...
+### 
+[Team Meeetings ...](https://github.com/ehb2004/bookworms/issues?q=is%3Aissue%20state%3Aopen%20label%3Ameetings)
 Standups ...
 
 ### Start of Team Proposal (Due: October 21, 2025)
